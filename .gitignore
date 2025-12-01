@@ -1,0 +1,12 @@
+# Compiled files
+*.exe
+*.out
+finance_tracker
+
+# Data files (exclude from version control)
+transactions.csv
+users.csv
+
+# System files
+.DS_Store
+Thumbs.db
